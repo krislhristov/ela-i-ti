@@ -6,6 +6,6 @@ window.ELAITI_CAMPAIGN_LIVE = {
     "donors": 144,
     "source": "platformata.bg",
     "target": 52000.0,
-    "updated": "2026-12-22T11:34:03+02:00"
+    "updated": "2026-12-23T20:00:36+02:00"
   }
 };
